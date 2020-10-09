@@ -1,4 +1,4 @@
-Welcome to the Tetris wiki!
+### Welcome to the Tetris wiki!### 
 
 There are two folders within the project. Src and Test
 
